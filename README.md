@@ -15,3 +15,6 @@ alerts you when a new unknown device joins, and flags risky open ports
 python3 network_monitor.py
 ```
 
+
+## Author
+I.F.H.A
