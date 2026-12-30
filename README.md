@@ -16,4 +16,4 @@ python3 network_monitor.py
 ```
 
 ## Author
-Ibrahym Fahd Hussain Al-hathiq - Cybersecurity and Networks, Amran University (2026), Amran, Yemen.
+Roger - Cybersecurity and Networks graduate, Yemen.
